@@ -5,8 +5,6 @@ Here you'll find my journey in coding, projects, and experiments. Let's connect 
 
 ---
 
----
-
 ## 🔧 About Me
 - 🎓 Student at **SMK Telkom Malang**, majoring in Software Engineering.  
 - 💻 Focused on **Mobile Development with Flutter**.  
